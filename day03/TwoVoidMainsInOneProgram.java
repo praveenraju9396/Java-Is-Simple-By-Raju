@@ -16,3 +16,5 @@ public class TwoVoidMainsInOneProgram {
 }
 //EXPLANATION:-
 // NO,WE CANNOT WRITE WITH SAME ARGUMENTS,BUT WE CAN WRITE TWO VOIDS WITH DIFFERENT ARGUMENTS
+//HERE THE OUTPUT IS HELLO ONLY BECAUSE OF PRIORITY GOES TO (String[] args)
+//incase (String[] args) is not present in our code then first method is going to executed.
